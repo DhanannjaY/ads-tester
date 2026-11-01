@@ -4,7 +4,7 @@
     <meta name="adstork-site-verification" content="adstork-site-verification-aa6255abeb7c889a20a12580b27ba7b0958a" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Himalayan Wanderer - Premium Nepal Travel Blog</title>
+    <title>Ad Preview Studio - Publisher Ad Testing</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -12,6 +12,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
     <style>
         body {
@@ -151,40 +153,611 @@
             from { opacity: 0; transform: scale(0.95); }
             to { opacity: 1; transform: scale(1); }
         }
+
+        :root { color-scheme: light; --ink: #172d3b; --muted-ink: #647681; --evergreen: #315e78; --paper: #f4f5f1; --line: rgba(23, 45, 59, .12); --panel: #ffffff; --coral: #ed765d; --sky: #dceaf0; }
+        html { scroll-behavior: smooth; }
+        body { text-rendering: optimizeLegibility; }
+        a, button { -webkit-tap-highlight-color: transparent; }
+        a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #d45f4b; outline-offset: 3px; }
+        [id] { scroll-margin-top: 6rem; }
+        .skip-link { position: fixed; top: 10px; left: 10px; z-index: 1001; transform: translateY(-160%); padding: 12px 16px; border-radius: 999px; background: var(--ink); color: white; font-size: .875rem; font-weight: 700; box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+        .skip-link:focus { transform: translateY(0); }
+        .mobile-menu { display: none; position: absolute; top: calc(100% + 1px); left: 0; right: 0; padding: 12px 20px 20px; background: #fbfcfa; border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px rgba(24,43,39,.09); }
+        .mobile-menu.is-open { display: grid; }
+        .mobile-menu a { min-height: 48px; display: flex; align-items: center; padding: 13px 10px; border-bottom: 1px solid var(--line); color: var(--ink); font-size: .9rem; font-weight: 600; }
+        .mobile-menu a:last-child { border-bottom: 0; }
+        @media (min-width: 1024px) { .mobile-menu { display: none !important; } }
+        #ad-tester-panel, #push-prompt { border-color: var(--line); box-shadow: 0 24px 70px rgba(16,37,36,.18); }
+        @media (max-width: 640px) {
+            header > div { height: 68px; }
+            #push-prompt { left: 12px; right: 12px; bottom: 72px; max-width: none; }
+            #ad-tester-panel { right: 12px; bottom: 82px; width: min(320px, calc(100vw - 24px)); }
+            #toggle-tester { right: 16px; bottom: 84px; width: 48px; height: 48px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+        }
+        /* New direction: airy travel journal with a split image-led cover */
+        :root {
+            --ink: #172d3b;
+            --muted-ink: #647681;
+            --evergreen: #315e78;
+            --paper: #f4f5f1;
+            --line: rgba(23, 45, 59, .12);
+            --panel: #ffffff;
+            --coral: #ed765d;
+            --sky: #dceaf0;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            color: var(--ink);
+            background: #f4f5f1;
+            background-image: radial-gradient(ellipse at 6% 18%, rgba(211, 230, 235, .52), transparent 33rem);
+        }
+        h1, h2, h3, h4, .font-serif { font-family: 'DM Serif Display', Georgia, serif; }
+        header {
+            background: rgba(250, 251, 248, .94) !important;
+            border-color: rgba(23, 45, 59, .09) !important;
+            box-shadow: 0 5px 24px rgba(24, 48, 60, .04);
+        }
+        header a, header nav { color: var(--ink) !important; }
+        header nav a:hover, header a:hover { color: #d45f4b !important; }
+        header a > div, footer a > div {
+            background: #dceaf0 !important;
+            color: #21475c !important;
+            border-radius: 14px !important;
+            box-shadow: none !important;
+        }
+        header a > span { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400 !important; letter-spacing: -.04em !important; }
+        header button.bg-slate-900, header a.bg-slate-900 {
+            background: var(--ink) !important;
+            color: white !important;
+            border-radius: 999px !important;
+            box-shadow: 0 8px 18px rgba(23, 45, 59, .13) !important;
+        }
+        header button.bg-slate-900:hover, header a.bg-slate-900:hover { background: #315e78 !important; color: #fff !important; }
+        .mobile-menu {
+            background: #fbfcfa;
+            border-color: var(--line);
+            box-shadow: 0 18px 32px rgba(20, 50, 62, .12);
+        }
+        .mobile-menu a { color: var(--ink); border-color: var(--line); }
+        .mobile-menu a:hover { color: #d45f4b; }
+        .skip-link { background: var(--ink); color: white; }
+        body > section#home {
+            display: flex;
+            height: 690px !important;
+            min-height: 620px;
+            justify-content: flex-start;
+            border-radius: 0;
+            box-shadow: none;
+            background: #eaf0ed;
+            overflow: hidden;
+            border-bottom: 1px solid rgba(23, 45, 59, .08);
+        }
+        body > section#home > img {
+            left: auto !important;
+            right: 0;
+            top: 5% !important;
+            width: 54% !important;
+            height: 90% !important;
+            border-radius: 34px 0 0 34px;
+            filter: saturate(.8) brightness(.98);
+            transform: none;
+        }
+        body > section#home > div:nth-child(2) {
+            background: linear-gradient(90deg, #eaf0ed 0%, #eaf0ed 39%, rgba(234, 240, 237, .92) 46%, rgba(234, 240, 237, .48) 57%, transparent 74%);
+        }
+        body > section#home > div.relative {
+            width: min(100% - 3rem, 76rem);
+            max-width: 76rem;
+            margin: 1rem auto 0;
+            text-align: left;
+        }
+        body > section#home h1 {
+            max-width: 610px;
+            margin-left: 0;
+            color: var(--ink);
+            font-size: clamp(3.6rem, 6.5vw, 6.7rem);
+            line-height: .98;
+            letter-spacing: -.055em;
+            text-wrap: balance;
+            text-shadow: none;
+        }
+        body > section#home p { max-width: 470px; margin-left: 0; color: #526873; font-size: 1.08rem; }
+        body > section#home span:first-child {
+            background: #fff !important;
+            color: #c45c48 !important;
+            border: 1px solid rgba(196, 92, 72, .2);
+            border-radius: 999px !important;
+            box-shadow: none !important;
+            font-family: 'Manrope', sans-serif;
+            letter-spacing: .12em;
+        }
+        body > section#home > div.relative > div { justify-content: flex-start; }
+        body > section#home a:first-child {
+            color: white !important;
+            background: #315e78 !important;
+            border-radius: 999px !important;
+            box-shadow: 0 10px 24px rgba(49, 94, 120, .2) !important;
+        }
+        body > section#home a:first-child:hover { background: #23485f !important; transform: translateY(-2px); }
+        body > section#home button { color: var(--ink); border-color: rgba(23, 45, 59, .2) !important; background: rgba(255,255,255,.55) !important; border-radius: 999px !important; }
+        main { color: var(--ink); }
+        main h2 { color: var(--ink) !important; font-size: clamp(2.5rem, 4vw, 3.6rem); letter-spacing: -.045em; }
+        main h3, main h4 { color: var(--ink) !important; }
+        main > div > div:first-child > div:first-child { border-color: var(--line) !important; }
+        main > div > div:first-child > div:first-child p { color: var(--muted-ink); }
+        main a.text-teal-700, main button.text-teal-700 { color: #c45c48 !important; }
+        main article {
+            background: white !important;
+            border: 1px solid rgba(23, 45, 59, .08) !important;
+            border-radius: 22px !important;
+            box-shadow: 0 14px 38px rgba(24, 48, 60, .07) !important;
+        }
+        main article .p-8, main article .p-6 { background: white; }
+        main article h3 { font-size: 1.55rem; letter-spacing: -.025em; }
+        main article p { color: #61737c !important; }
+        main article span.bg-white\/90 { background: rgba(255,255,255,.94) !important; color: #315e78 !important; border-radius: 999px !important; }
+        main article:hover { border-color: rgba(49, 94, 120, .22) !important; box-shadow: 0 22px 48px rgba(24, 48, 60, .12) !important; }
+        main article .relative.h-\[400px\] { height: 430px; }
+        main aside > div > div:not(.ad-container) {
+            background: white !important;
+            color: var(--ink);
+            border: 1px solid rgba(23, 45, 59, .08) !important;
+            border-radius: 22px !important;
+            box-shadow: 0 12px 34px rgba(24, 48, 60, .06) !important;
+        }
+        main aside > div > div:not(.ad-container) p,
+        main aside > div > div:not(.ad-container) span { color: var(--muted-ink); }
+        main aside > div > div:not(.ad-container) a { color: var(--ink); }
+        main aside > div > div:not(.ad-container) a:hover { color: #c45c48; }
+        main aside > div > div.bg-slate-900 {
+            background: linear-gradient(145deg, #244b60, #193746) !important;
+            border: 0 !important;
+        }
+        main aside > div > div.bg-slate-900 h3 { color: white !important; }
+        main aside > div > div.bg-slate-900 p { color: #d1dfe4 !important; }
+        main aside > div > div.bg-slate-900 input {
+            background: rgba(255,255,255,.12) !important;
+            border-color: rgba(255,255,255,.2) !important;
+            color: white !important;
+        }
+        main aside > div > div.bg-slate-900 button {
+            color: white !important;
+            background: #d96d56 !important;
+            border-radius: 999px !important;
+        }
+        footer { background: #172d3b !important; border-top: 0; }
+        footer h4 { color: white; }
+        footer a:hover { color: #f4a28d !important; }
+        #toggle-tester { color: white; background: #315e78; box-shadow: 0 8px 24px rgba(24, 48, 60, .2); }
+        #toggle-tester:hover { background: #23485f; }
+        @media (max-width: 760px) {
+            body > section#home { height: 760px !important; min-height: 680px; align-items: flex-end; }
+            body > section#home > img {
+                top: 0 !important;
+                width: 100% !important;
+                height: 54% !important;
+                border-radius: 0 0 28px 28px;
+                object-position: center 42%;
+            }
+            body > section#home > div:nth-child(2) {
+                background: linear-gradient(0deg, #eaf0ed 40%, rgba(234,240,237,.75) 57%, transparent 75%);
+            }
+            body > section#home > div.relative { width: calc(100% - 2.5rem); margin: 0 auto 2.2rem; }
+            body > section#home h1 { max-width: 590px; font-size: clamp(3.4rem, 13vw, 5.6rem); }
+            body > section#home p { font-size: 1rem; }
+            main article .relative.h-\[400px\] { height: 320px; }
+        }
+        :root {
+            --ink: #e8edf5;
+            --muted-ink: #9aa8bb;
+            --evergreen: #63e3c2;
+            --paper: #090f1d;
+            --line: rgba(179, 196, 220, .14);
+            --panel: #111a2b;
+            --coral: #ffbe76;
+            --sky: #1c2940;
+        }
+        body {
+            color: var(--ink);
+            background: #090f1d;
+            background-image: radial-gradient(ellipse at 50% -18%, rgba(35, 91, 105, .27), transparent 42rem);
+            font-family: 'Manrope', sans-serif;
+        }
+        h1, h2, h3, h4, .font-serif { font-family: 'Space Grotesk', sans-serif; }
+        header {
+            background: rgba(9, 15, 29, .88) !important;
+            border-color: var(--line) !important;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .15);
+        }
+        header > div { height: 76px; }
+        header a, header nav { color: #d7e1ef !important; }
+        header nav a:hover, header a:hover { color: #69e2c3 !important; }
+        header a > div, footer a > div {
+            color: #07151a !important;
+            background: #65e2c2 !important;
+            border-radius: 13px !important;
+            box-shadow: 0 8px 24px rgba(101, 226, 194, .16) !important;
+        }
+        header a > span { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; font-weight: 700 !important; letter-spacing: -.04em !important; }
+        header button.bg-slate-900, header a.bg-slate-900 {
+            color: #07151a !important;
+            background: #65e2c2 !important;
+            border-radius: 12px !important;
+            box-shadow: none !important;
+        }
+        header button.bg-slate-900:hover, header a.bg-slate-900:hover { color: #07151a !important; background: #9af0d9 !important; }
+        .mobile-menu { background: #10192a; border-color: var(--line); box-shadow: 0 18px 32px rgba(0, 0, 0, .3); }
+        .mobile-menu a { color: #d7e1ef; border-color: var(--line); }
+        .mobile-menu a:hover { color: #69e2c3; }
+        .skip-link { background: #65e2c2; color: #07151a; }
+        .studio-hero {
+            position: relative;
+            display: block !important;
+            height: auto !important;
+            min-height: 0 !important;
+            overflow: hidden;
+            padding: clamp(4.5rem, 8vw, 7.5rem) 1.5rem clamp(4rem, 7vw, 6.5rem);
+            border: 0 !important;
+            background: radial-gradient(ellipse at 78% 45%, rgba(23, 109, 108, .2), transparent 35rem), linear-gradient(180deg, #0b1323, #090f1d) !important;
+        }
+        .studio-hero > .studio-hero__glow {
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(170, 197, 224, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(170, 197, 224, .035) 1px, transparent 1px);
+            background-size: 54px 54px;
+            mask-image: linear-gradient(to bottom, black, transparent 88%);
+            pointer-events: none;
+        }
+        body > section#home > div:nth-child(2) { background: none !important; }
+        body > section#home > div.relative.studio-hero__inner {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: minmax(0, .95fr) minmax(420px, 1.05fr);
+            align-items: center;
+            gap: clamp(3rem, 7vw, 7rem);
+            width: min(100%, 1280px);
+            max-width: 1280px;
+            margin: 0 auto;
+            text-align: left;
+        }
+        .studio-hero__copy { max-width: 590px; }
+        .studio-kicker, .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: .55rem;
+            color: #81ebd0;
+            font-family: 'DM Mono', monospace;
+            font-size: .69rem;
+            font-weight: 500;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+        }
+        .studio-kicker { padding: .6rem .8rem; border: 1px solid rgba(101, 226, 194, .22); border-radius: 999px; background: rgba(56, 167, 146, .08); }
+        .studio-kicker i { font-size: .65rem; }
+        body > section#home h1 {
+            max-width: 650px;
+            margin: 1.5rem 0 1.1rem;
+            color: #f3f6fb;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(3.2rem, 6.5vw, 5.65rem);
+            font-weight: 600;
+            letter-spacing: -.075em;
+            line-height: .99;
+        }
+        .studio-hero__copy > p { max-width: 510px !important; margin: 0 !important; color: #a4b2c5 !important; font-size: 1.05rem !important; line-height: 1.8; }
+        .studio-hero__actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+        body > section#home .studio-hero__actions a {
+            display: inline-flex;
+            min-height: 52px;
+            align-items: center;
+            justify-content: center;
+            gap: .65rem;
+            padding: .85rem 1.15rem;
+            border: 1px solid transparent !important;
+            border-radius: 12px !important;
+            font-size: .88rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+        body > section#home .studio-hero__actions a:first-child { color: #08151a !important; background: #65e2c2 !important; box-shadow: 0 10px 28px rgba(65, 212, 177, .14) !important; }
+        body > section#home .studio-hero__actions a:first-child:hover { background: #9af0d9 !important; transform: translateY(-2px); }
+        body > section#home .studio-hero__actions a:last-child { color: #d7e1ef !important; background: rgba(255,255,255,.035) !important; border-color: rgba(190, 207, 228, .19) !important; }
+        body > section#home .studio-hero__actions a:last-child:hover { border-color: rgba(101, 226, 194, .5) !important; background: rgba(255,255,255,.07) !important; }
+        .studio-proof { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 2.2rem; color: #8595aa; font-size: .75rem; }
+        .studio-proof span { display: inline-flex; align-items: center; gap: .45rem; }
+        .studio-proof i { color: #67dfbe; font-size: .7rem; }
+        .studio-preview {
+            position: relative;
+            padding: 1px;
+            border: 1px solid rgba(184, 203, 226, .18);
+            border-radius: 20px;
+            background: linear-gradient(145deg, rgba(155, 184, 211, .22), rgba(90, 119, 150, .05));
+            box-shadow: 0 32px 90px rgba(0, 0, 0, .35), 0 0 70px rgba(45, 154, 138, .08);
+        }
+        .studio-preview__window { overflow: hidden; border-radius: 19px; background: #0e1728; }
+        .studio-preview__top { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.2rem; border-bottom: 1px solid rgba(178, 196, 220, .1); }
+        .studio-preview__brand { display: flex; align-items: center; gap: .75rem; color: #dce5f1; font-size: .78rem; font-weight: 700; }
+        .studio-preview__brand-mark { display: grid; width: 30px; height: 30px; place-items: center; border-radius: 9px; color: #08201c; background: #65e2c2; font-size: .75rem; }
+        .studio-preview__status { display: inline-flex; align-items: center; gap: .45rem; color: #87e9d1; font-family: 'DM Mono', monospace; font-size: .62rem; letter-spacing: .05em; text-transform: uppercase; }
+        .studio-preview__status i { font-size: .45rem; }
+        .studio-preview__body { padding: clamp(1.1rem, 3vw, 1.65rem); }
+        .studio-preview__meta { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 1.2rem; color: #8292a8; font-family: 'DM Mono', monospace; font-size: .62rem; }
+        .studio-preview__ad {
+            display: grid;
+            grid-template-columns: 1fr 112px;
+            gap: 1rem;
+            align-items: center;
+            min-height: 138px;
+            padding: 1.25rem;
+            border: 1px solid rgba(116, 151, 185, .19);
+            border-radius: 13px;
+            background: linear-gradient(115deg, rgba(27, 46, 67, .97), rgba(17, 35, 49, .96));
+        }
+        .studio-preview__ad-label { color: #79e7ca; font-family: 'DM Mono', monospace; font-size: .57rem; letter-spacing: .12em; text-transform: uppercase; }
+        .studio-preview__ad h2 { margin: .55rem 0 .4rem; color: #f3f6fb; font-size: 1.08rem; letter-spacing: -.035em; }
+        .studio-preview__ad p { margin: 0; color: #9eafc2; font-size: .7rem; line-height: 1.6; }
+        .studio-preview__visual { display: grid; width: 100%; aspect-ratio: 1; place-items: center; border: 1px solid rgba(145, 209, 195, .23); border-radius: 11px; color: #a7f2df; background: radial-gradient(circle at 50% 40%, rgba(101, 226, 194, .22), rgba(47, 86, 97, .22) 50%, rgba(16, 29, 46, .8)); font-size: 1.6rem; }
+        .studio-preview__metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: .65rem; margin-top: .75rem; }
+        .studio-preview__metric { padding: .8rem .85rem; border: 1px solid rgba(178, 196, 220, .1); border-radius: 10px; background: rgba(255,255,255,.025); }
+        .studio-preview__metric span { display: block; color: #8190a4; font-family: 'DM Mono', monospace; font-size: .55rem; letter-spacing: .06em; text-transform: uppercase; }
+        .studio-preview__metric strong { display: block; margin-top: .4rem; color: #e3ebf5; font-size: .88rem; font-weight: 700; }
+        .studio-preview__metric strong em { color: #78e6c9; font-size: .61rem; font-style: normal; }
+        main { color: #e6edf6; }
+        main > div.grid { gap: clamp(2.5rem, 5vw, 4.5rem); }
+        main h2 { color: #eef3f8 !important; font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 3vw, 2.7rem); letter-spacing: -.055em; }
+        main h3, main h4 { color: #ecf2f8 !important; font-family: 'Space Grotesk', sans-serif; }
+        main > div > div:first-child > div:first-child { border-color: var(--line) !important; }
+        main > div > div:first-child > div:first-child p { color: #9aa8bb; }
+        main a.text-teal-700, main button.text-teal-700 { color: #71e2c4 !important; }
+        main article, main aside > div > div:not(.ad-container) {
+            color: #e7eef6;
+            background: #111a2b !important;
+            border: 1px solid rgba(179, 196, 220, .12) !important;
+            border-radius: 16px !important;
+            box-shadow: 0 16px 42px rgba(0, 0, 0, .15) !important;
+        }
+        main article .p-8, main article .p-6 { background: #111a2b; }
+        main article h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.35rem; letter-spacing: -.04em; }
+        main article p, main aside > div > div:not(.ad-container) p { color: #9aa8bb !important; }
+        main article span.bg-white\/90 { color: #b7f4e3 !important; background: rgba(16, 44, 49, .9) !important; }
+        main article:hover { border-color: rgba(101, 226, 194, .28) !important; box-shadow: 0 22px 50px rgba(0, 0, 0, .25) !important; }
+        main article .relative.h-\[400px\] { height: 360px; }
+        main aside > div > div:not(.ad-container) a { color: #e7eef6; }
+        main aside > div > div:not(.ad-container) a:hover { color: #71e2c4; }
+        main aside > div > div.bg-slate-900 { background: linear-gradient(145deg, #12293a, #101a2b) !important; border-color: rgba(101, 226, 194, .14) !important; }
+        main aside > div > div.bg-slate-900 h3 { color: #f2f6fa !important; }
+        main aside > div > div.bg-slate-900 p { color: #9aa8bb !important; }
+        main aside > div > div.bg-slate-900 input { color: #f3f6fb !important; background: rgba(255,255,255,.06) !important; border-color: rgba(179, 196, 220, .16) !important; }
+        main aside > div > div.bg-slate-900 button { color: #07151a !important; background: #65e2c2 !important; border-radius: 10px !important; }
+        .ad-container, .native-ad { border-color: rgba(179, 196, 220, .14) !important; background-color: #111a2b !important; box-shadow: 0 16px 42px rgba(0, 0, 0, .14); }
+        .ad-container:hover { box-shadow: 0 18px 46px rgba(0, 0, 0, .22); }
+        .ad-leaderboard-strip, .ad-billboard-strip { background: #0c1423 !important; border-color: rgba(179, 196, 220, .1) !important; }
+        .ad-mobile-strip { background: rgba(10, 16, 29, .96) !important; border-color: rgba(179, 196, 220, .14) !important; box-shadow: 0 -8px 26px rgba(0, 0, 0, .24) !important; }
+        .ad-label { color: #9aa8bb; background: #111a2b; border-color: rgba(179, 196, 220, .14); }
+        .native-ad-header { color: #a9b5c5; background: #151f31; border-color: var(--line); }
+        .native-ad .p-6 { color: #e7eef6; }
+        .native-ad p { color: #9aa8bb !important; }
+        .video-ad-container { background: #060b14; }
+        .sticky-sidebar { top: 6rem; }
+        footer { color: #96a4b7 !important; background: #070c16 !important; border-top: 1px solid rgba(179, 196, 220, .1); }
+        footer h4 { color: #e8edf5 !important; }
+        footer a:hover { color: #71e2c4 !important; }
+        #toggle-tester { color: #07151a; background: #65e2c2; box-shadow: 0 8px 28px rgba(65, 212, 177, .22); }
+        #toggle-tester:hover { background: #9af0d9; }
+        #ad-tester-panel, #push-prompt { color: #e8edf5; background: #111a2b; border-color: rgba(179, 196, 220, .16); }
+        #ad-tester-panel h3, #push-prompt h4 { color: #f2f6fb; }
+        #ad-tester-panel p, #push-prompt p { color: #a5b1c1; }
+        #ad-tester-panel > div:first-child { border-color: var(--line); }
+        #ad-tester-panel button:not(#close-tester) { color: #dfe8f3; background: #172338; border-color: rgba(179, 196, 220, .14); }
+        #close-tester { color: #a7b3c2; background: #172338; }
+        #push-prompt button:first-child { color: #07151a; background: #65e2c2; }
+        #push-prompt button:last-child { color: #dfe8f3; background: #172338; }
+        @media (max-width: 900px) {
+            body > section#home > div.relative.studio-hero__inner { grid-template-columns: 1fr; gap: 3rem; max-width: 700px; }
+            .studio-hero__copy { max-width: 650px; }
+        }
+        @media (max-width: 640px) {
+            .studio-hero { padding: 3.75rem 1.25rem 3.25rem; }
+            body > section#home > div.relative.studio-hero__inner { width: 100%; margin: 0 auto; }
+            body > section#home h1 { font-size: clamp(3.05rem, 13vw, 4.5rem); }
+            .studio-hero__copy > p { font-size: .95rem !important; }
+            .studio-preview__top { padding: .85rem; }
+            .studio-preview__body { padding: .8rem; }
+            .studio-preview__ad { grid-template-columns: 1fr 82px; gap: .7rem; min-height: 118px; padding: .9rem; }
+            .studio-preview__ad h2 { font-size: .94rem; }
+            .studio-preview__ad p { font-size: .62rem; }
+            .studio-preview__metric { padding: .65rem .55rem; }
+            .studio-preview__metric span { font-size: .48rem; }
+            .studio-preview__metric strong { font-size: .76rem; }
+            main article .relative.h-\[400px\] { height: 280px; }
+            #toggle-tester { right: 16px; bottom: 84px; width: 48px; height: 48px; }
+        }
+        :root {
+            --ink: #1c2a3d;
+            --muted-ink: #66778a;
+            --evergreen: #187c6d;
+            --paper: #f6f8f6;
+            --line: rgba(28, 42, 61, .12);
+            --panel: #ffffff;
+            --coral: #d87554;
+            --sky: #e7f0ed;
+        }
+        body {
+            color: var(--ink);
+            background: #f6f8f6;
+            background-image: radial-gradient(ellipse at 50% -18%, rgba(214, 235, 228, .7), transparent 42rem);
+        }
+        header { background: rgba(255,255,255,.92) !important; border-color: var(--line) !important; box-shadow: 0 6px 24px rgba(28,42,61,.05); }
+        header a, header nav { color: #26364a !important; }
+        header nav a:hover, header a:hover { color: #187c6d !important; }
+        header a > div, footer a > div { color: #fff !important; background: #187c6d !important; box-shadow: 0 8px 24px rgba(24,124,109,.15) !important; }
+        header button.bg-slate-900, header a.bg-slate-900 { color: #fff !important; background: #1c2a3d !important; box-shadow: 0 8px 18px rgba(28,42,61,.1) !important; }
+        header button.bg-slate-900:hover, header a.bg-slate-900:hover { color: #fff !important; background: #187c6d !important; }
+        .mobile-menu { background: #fff; border-color: var(--line); box-shadow: 0 18px 32px rgba(28,42,61,.1); }
+        .mobile-menu a { color: #26364a; border-color: var(--line); }
+        .mobile-menu a:hover { color: #187c6d; }
+        .studio-hero { background: radial-gradient(ellipse at 78% 45%, rgba(207,233,223,.8), transparent 35rem), linear-gradient(180deg,#f8faf8,#f1f6f3) !important; }
+        .studio-hero > .studio-hero__glow {
+            background-image: linear-gradient(rgba(42,77,75,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(42,77,75,.045) 1px,transparent 1px);
+        }
+        .studio-kicker { color: #187c6d; border-color: rgba(24,124,109,.2); background: rgba(255,255,255,.7); }
+        body > section#home h1 { color: #1c2a3d; }
+        .studio-hero__copy > p { color: #66778a !important; }
+        body > section#home .studio-hero__actions a:first-child { color: #fff !important; background: #187c6d !important; box-shadow: 0 10px 28px rgba(24,124,109,.16) !important; }
+        body > section#home .studio-hero__actions a:first-child:hover { background: #126858 !important; }
+        body > section#home .studio-hero__actions a:last-child { color: #26364a !important; background: rgba(255,255,255,.72) !important; border-color: rgba(28,42,61,.14) !important; }
+        body > section#home .studio-hero__actions a:last-child:hover { border-color: rgba(24,124,109,.4) !important; background: #fff !important; }
+        .studio-proof { color: #69798a; }
+        .studio-proof i { color: #187c6d; }
+        .studio-preview { border-color: rgba(28,42,61,.13); background: linear-gradient(145deg,rgba(255,255,255,.95),rgba(228,238,233,.8)); box-shadow: 0 32px 80px rgba(38,63,54,.12),0 0 70px rgba(45,154,138,.07); }
+        .studio-preview__window { background: #fff; }
+        .studio-preview__top { border-color: rgba(28,42,61,.09); }
+        .studio-preview__brand { color: #26364a; }
+        .studio-preview__brand-mark { color: #fff; background: #187c6d; }
+        .studio-preview__status, .studio-preview__ad-label, .studio-preview__metric strong em { color: #187c6d; }
+        .studio-preview__body { background: #fbfcfb; }
+        .studio-preview__meta, .studio-preview__metric span { color: #8290a0; }
+        .studio-preview__ad { border-color: rgba(28,42,61,.1); background: linear-gradient(115deg,#f1f6f3,#edf4f1); }
+        .studio-preview__ad h2, .studio-preview__metric strong { color: #1c2a3d; }
+        .studio-preview__ad p { color: #66778a; }
+        .studio-preview__visual { border-color: rgba(24,124,109,.13); color: #187c6d; background: radial-gradient(circle at 50% 40%,#d7ece3,#e6f0eb 55%,#f5f8f6); }
+        .studio-preview__metric { border-color: rgba(28,42,61,.09); background: #fff; }
+        main { color: #26364a; }
+        main h2 { color: #1c2a3d !important; }
+        main h3, main h4 { color: #26364a !important; }
+        main > div > div:first-child > div:first-child p { color: #66778a; }
+        main a.text-teal-700, main button.text-teal-700 { color: #187c6d !important; }
+        main article, main aside > div > div:not(.ad-container) { color: #26364a; background: #fff !important; border-color: rgba(28,42,61,.1) !important; box-shadow: 0 16px 42px rgba(28,42,61,.06) !important; }
+        main article .p-8, main article .p-6 { background: #fff; }
+        main article p, main aside > div > div:not(.ad-container) p { color: #66778a !important; }
+        main article span.bg-white\/90 { color: #176f62 !important; background: rgba(255,255,255,.94) !important; }
+        main article:hover { border-color: rgba(24,124,109,.22) !important; box-shadow: 0 22px 50px rgba(28,42,61,.1) !important; }
+        main aside > div > div:not(.ad-container) a { color: #26364a; }
+        main aside > div > div:not(.ad-container) a:hover { color: #187c6d; }
+        main aside > div > div.bg-slate-900 { background: linear-gradient(145deg,#f0f6f3,#e9f2ee) !important; border-color: rgba(24,124,109,.14) !important; }
+        main aside > div > div.bg-slate-900 h3 { color: #1c2a3d !important; }
+        main aside > div > div.bg-slate-900 p { color: #66778a !important; }
+        main aside > div > div.bg-slate-900 input { color: #26364a !important; background: #fff !important; border-color: rgba(28,42,61,.14) !important; }
+        main aside > div > div.bg-slate-900 button { color: #fff !important; background: #187c6d !important; }
+        .ad-container, .native-ad { border-color: rgba(28,42,61,.1) !important; background-color: #fff !important; box-shadow: 0 16px 42px rgba(28,42,61,.05); }
+        .ad-container:hover { box-shadow: 0 18px 46px rgba(28,42,61,.1); }
+        .ad-leaderboard-strip, .ad-billboard-strip { background: #f0f4f1 !important; border-color: rgba(28,42,61,.08) !important; }
+        .ad-mobile-strip { background: rgba(255,255,255,.97) !important; border-color: rgba(28,42,61,.12) !important; box-shadow: 0 -8px 26px rgba(28,42,61,.1) !important; }
+        .ad-label { color: #78889a; background: #fff; border-color: rgba(28,42,61,.1); }
+        .native-ad-header { color: #66778a; background: #f7f9f7; border-color: var(--line); }
+        .native-ad .p-6 { color: #26364a; }
+        .native-ad p { color: #66778a !important; }
+        .video-ad-container { background: #e9eeeb; }
+        footer { color: #66778a !important; background: #eef2ef !important; border-color: rgba(28,42,61,.09); }
+        footer h4 { color: #26364a !important; }
+        footer a:hover { color: #187c6d !important; }
+        footer .bg-slate-900 { color: #516275; background: #fff; }
+        #toggle-tester { color: #fff; background: #187c6d; box-shadow: 0 8px 28px rgba(24,124,109,.2); }
+        #toggle-tester:hover { background: #126858; }
+        #ad-tester-panel, #push-prompt { color: #26364a; background: #fff; border-color: rgba(28,42,61,.12); }
+        #ad-tester-panel h3, #push-prompt h4 { color: #1c2a3d; }
+        #ad-tester-panel p, #push-prompt p { color: #66778a; }
+        #ad-tester-panel button:not(#close-tester) { color: #26364a; background: #f5f7f5; border-color: rgba(28,42,61,.12); }
+        #close-tester { color: #66778a; background: #f1f4f2; }
+        #push-prompt button:first-child { color: #fff; background: #187c6d; }
+        #push-prompt button:last-child { color: #26364a; background: #f1f4f2; }
+        body, button, input {
+            font-family: 'Manrope', sans-serif;
+            font-feature-settings: "kern";
+            text-rendering: optimizeLegibility;
+        }
+        .studio-hero__copy h1,
+        main h2,
+        main article h3,
+        main aside h3,
+        .native-ad h4 {
+            font-family: 'DM Serif Display', Georgia, serif;
+            font-weight: 400;
+            text-wrap: balance;
+        }
+        .studio-hero__copy h1 {
+            font-size: clamp(3.55rem, 6.7vw, 6rem);
+            letter-spacing: -.045em;
+            line-height: 1;
+        }
+        .studio-hero__copy > p {
+            font-size: 1.03rem !important;
+            line-height: 1.85;
+            letter-spacing: -.01em;
+        }
+        header a > span {
+            font-family: 'DM Serif Display', Georgia, serif;
+            font-size: 1.3rem;
+            font-weight: 400 !important;
+            letter-spacing: -.035em !important;
+        }
+        header nav { font-size: .82rem; letter-spacing: .01em; }
+        .studio-kicker, .studio-preview__status, .studio-preview__meta,
+        .studio-preview__ad-label, .studio-preview__metric span, .ad-label {
+            font-family: 'DM Mono', monospace;
+            letter-spacing: .1em;
+        }
+        .studio-preview__brand { font-family: 'Manrope', sans-serif; font-weight: 700; letter-spacing: -.02em; }
+        .studio-preview__ad h2 { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; letter-spacing: -.02em; }
+        .studio-preview__metric strong { font-family: 'Manrope', sans-serif; font-variant-numeric: tabular-nums; letter-spacing: -.035em; }
+        main h2 { font-size: clamp(2.4rem, 4vw, 3.4rem); letter-spacing: -.04em; line-height: 1.08; }
+        main article h3, main aside h3, .native-ad h4 { letter-spacing: -.025em; line-height: 1.16; }
+        main article p, main aside p, .native-ad p { line-height: 1.8; }
+        #ad-tester-panel h3, #push-prompt h4, footer h4 {
+            font-family: 'Manrope', sans-serif;
+            font-weight: 700;
+            letter-spacing: -.025em;
+        }
+        @media (max-width: 640px) {
+            .studio-hero__copy h1 { font-size: clamp(3.25rem, 13vw, 4.7rem); }
+            main h2 { font-size: clamp(2.2rem, 10vw, 2.8rem); }
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-teal-100 selection:text-teal-900">
+    <a class="skip-link" href="#latest">Skip to ad placements</a>
 
     <!-- ================= HEADER ================= -->
     <header class="bg-white/80 backdrop-blur-md border-b border-slate-200/60 sticky top-0 z-40 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-3 text-2xl font-bold text-slate-900 group">
+            <a href="#home" class="flex items-center gap-3 text-2xl font-bold text-slate-900 group">
                 <div class="w-10 h-10 bg-teal-700 rounded-xl flex items-center justify-center text-white shadow-lg shadow-teal-700/20 group-hover:scale-105 transition-transform">
-                    <i class="fas fa-mountain-sun"></i>
+                    <i class="fas fa-layer-group"></i>
                 </div>
-                <span class="font-serif tracking-tight">Himalayan Wanderer</span>
+                <span class="font-serif tracking-tight">Ad Preview Studio</span>
             </a>
             
             <nav class="hidden lg:flex items-center gap-10 text-sm font-semibold text-slate-600">
-                <a href="#" class="text-teal-700 relative after:absolute after:bottom-[-4px] after:left-0 after:w-full after:h-0.5 after:bg-teal-700">Home</a>
-                <a href="#" class="hover:text-teal-700 transition-colors">Trekking</a>
-                <a href="#" class="hover:text-teal-700 transition-colors">Culture & Heritage</a>
-                <a href="#" class="hover:text-teal-700 transition-colors">Wildlife</a>
-                <a href="#" class="hover:text-teal-700 transition-colors">Travel Tips</a>
+                <a href="#home" class="text-teal-700 relative after:absolute after:bottom-[-4px] after:left-0 after:w-full after:h-0.5 after:bg-teal-700">Overview</a>
+                <a href="#latest" class="hover:text-teal-700 transition-colors">Placements</a>
+                <a href="#trending" class="hover:text-teal-700 transition-colors">Test cases</a>
+                <a href="#newsletter" class="hover:text-teal-700 transition-colors">How it works</a>
             </nav>
 
             <div class="flex items-center gap-5">
-                <button class="text-slate-400 hover:text-teal-700 transition-colors"><i class="fas fa-search text-lg"></i></button>
-                <button class="hidden sm:flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-6 py-2.5 rounded-full transition-all shadow-lg shadow-slate-900/10">
-                    <i class="fas fa-user-plus text-xs"></i> Subscribe
-                </button>
-                <button class="lg:hidden text-slate-600 text-xl"><i class="fas fa-bars"></i></button>
+                <a href="#latest" class="hidden sm:flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-all shadow-lg shadow-slate-900/10">
+                    <i class="fas fa-flask text-xs"></i> Explore live demo
+                </a>
+                <button id="mobile-menu-toggle" class="lg:hidden text-slate-600 text-xl w-10 h-10 rounded-full hover:bg-slate-100" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu"><i class="fas fa-bars"></i></button>
             </div>
         </div>
+        <nav id="mobile-menu" class="mobile-menu lg:hidden" aria-label="Mobile navigation">
+            <a href="#home">Overview</a>
+            <a href="#latest">Placements</a>
+            <a href="#trending">Test cases</a>
+            <a href="#newsletter">How it works</a>
+            <a href="#latest">Explore the live demo <i class="fas fa-arrow-right ml-2 text-xs"></i></a>
+        </nav>
     </header>
 
     <!-- ================= AD SLOT 1: TOP LEADERBOARD (728x90) ================= -->
-    <div class="w-full bg-white border-b border-slate-100 py-4 flex justify-center">
+    <div class="ad-leaderboard-strip w-full bg-white border-b border-slate-100 py-4 flex justify-center">
         <div class="ad-container w-full max-w-[728px] h-[90px] mx-4">
             <span class="ad-label">Advertisement</span>
             
@@ -195,28 +768,49 @@
     </div>
 
     <!-- ================= HERO SECTION ================= -->
-    <section class="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" 
-             alt="Himalayas Nepal" class="absolute inset-0 w-full h-full object-cover scale-105 animate-[slowZoom_20s_ease-in-out_infinite]">
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/60 to-transparent"></div>
-        
-        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-20">
-            <span class="inline-flex items-center gap-2 bg-amber-500/90 backdrop-blur-sm text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-widest mb-6 shadow-lg">
-                <i class="fas fa-star text-[10px]"></i> Featured Destination
-            </span>
-            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-[1.1] tracking-tight">
-                Unveiling the Mysteries of the Himalayas
-            </h1>
-            <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
-                From the bustling streets of Kathmandu to the serene peaks of Annapurna, your ultimate guide to traveling Nepal.
-            </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <button class="w-full sm:w-auto bg-teal-600 hover:bg-teal-500 text-white font-semibold px-8 py-4 rounded-full transition-all shadow-lg shadow-teal-600/30 flex items-center justify-center gap-2">
-                    Start Exploring <i class="fas fa-arrow-right text-sm"></i>
-                </button>
-                <button class="w-full sm:w-auto bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white font-semibold px-8 py-4 rounded-full transition-all flex items-center justify-center gap-2">
-                    <i class="fas fa-play text-sm"></i> Watch Trailer
-                </button>
+    <section id="home" class="studio-hero">
+        <div class="studio-hero__glow" aria-hidden="true"></div>
+        <div class="relative studio-hero__inner">
+            <div class="studio-hero__copy">
+                <span class="studio-kicker"><i class="fas fa-circle"></i> Ad quality, without the guesswork</span>
+                <h1>Every placement.<br>Perfect before launch.</h1>
+                <p>Preview real ad formats in a realistic page, inspect how they behave, and fine-tune your setup before your audience ever sees it.</p>
+                <div class="studio-hero__actions">
+                    <a href="#latest">Explore live placements <i class="fas fa-arrow-right"></i></a>
+                    <a href="#trending">See what you can test <i class="fas fa-chevron-down"></i></a>
+                </div>
+                <div class="studio-proof">
+                    <span><i class="fas fa-check-circle"></i> Real page context</span>
+                    <span><i class="fas fa-check-circle"></i> Desktop + mobile</span>
+                    <span><i class="fas fa-check-circle"></i> One-click scenarios</span>
+                </div>
+            </div>
+            <div class="studio-preview" aria-label="Ad test workspace preview">
+                <div class="studio-preview__window">
+                    <div class="studio-preview__top">
+                        <div class="studio-preview__brand">
+                            <span class="studio-preview__brand-mark"><i class="fas fa-layer-group"></i></span>
+                            Placement inspector
+                        </div>
+                        <span class="studio-preview__status"><i class="fas fa-circle"></i> All systems ready</span>
+                    </div>
+                    <div class="studio-preview__body">
+                        <div class="studio-preview__meta"><span>CAMPAIGN / SPRING-26</span><span>DESKTOP PREVIEW</span></div>
+                        <div class="studio-preview__ad">
+                            <div>
+                                <span class="studio-preview__ad-label">Native placement · In feed</span>
+                                <h2>Make every impression count.</h2>
+                                <p>Review creative, placement, and page context in one clean workspace.</p>
+                            </div>
+                            <div class="studio-preview__visual"><i class="fas fa-bullseye"></i></div>
+                        </div>
+                        <div class="studio-preview__metrics">
+                            <div class="studio-preview__metric"><span>Ad formats</span><strong>06 <em>ready</em></strong></div>
+                            <div class="studio-preview__metric"><span>Breakpoints</span><strong>03 <em>covered</em></strong></div>
+                            <div class="studio-preview__metric"><span>Test status</span><strong><em>●</em> Passing</strong></div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -228,13 +822,13 @@
             <!-- LEFT COLUMN: Blog Posts -->
             <div class="lg:col-span-8 space-y-12">
                 
-                <div class="flex items-end justify-between border-b border-slate-200 pb-6">
+                <div id="latest" class="flex items-end justify-between border-b border-slate-200 pb-6">
                     <div>
-                        <h2 class="text-3xl font-bold text-slate-900">Latest from Nepal</h2>
-                        <p class="text-slate-500 mt-2 text-sm">Stories, guides, and inspiration for your next Himalayan adventure.</p>
+                        <h2 class="text-3xl font-bold text-slate-900">Live placement playground</h2>
+                        <p class="text-slate-500 mt-2 text-sm">A real publisher page gives every format the context it needs to be tested properly.</p>
                     </div>
-                    <a href="#" class="text-sm font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 transition-colors">
-                        View All <i class="fas fa-arrow-right text-xs"></i>
+                    <a href="#toggle-tester" onclick="document.getElementById('toggle-tester').click(); return false;" class="text-sm font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 transition-colors">
+                        Open test controls <i class="fas fa-arrow-right text-xs"></i>
                     </a>
                 </div>
 
@@ -378,46 +972,47 @@
                         </div>
                     </div>
 
-                    <!-- Popular Posts Widget -->
-                    <div class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
+                    <!-- Test Scenarios -->
+                    <div id="trending" class="bg-white rounded-3xl shadow-sm border border-slate-100 p-8">
                         <h3 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
-                            <i class="fas fa-fire text-amber-500"></i> Trending in Nepal
+                            <i class="fas fa-list-check text-amber-500"></i> Test scenarios
                         </h3>
                         <ul class="space-y-6">
                             <li class="flex gap-4 items-start group cursor-pointer">
                                 <span class="text-3xl font-bold text-slate-200 leading-none group-hover:text-teal-600 transition-colors">01</span>
                                 <div>
-                                    <a href="#" class="text-sm font-bold text-slate-800 group-hover:text-teal-700 transition-colors line-clamp-2">Annapurna Circuit: A Complete Packing List</a>
-                                    <span class="text-xs text-slate-500 mt-1 block">Trekking</span>
+                                    <a href="#latest" class="text-sm font-bold text-slate-800 group-hover:text-teal-700 transition-colors line-clamp-2">Display banner rendering</a>
+                                    <span class="text-xs text-slate-500 mt-1 block">728 × 90 · 300 × 250</span>
                                 </div>
                             </li>
                             <li class="flex gap-4 items-start group cursor-pointer">
                                 <span class="text-3xl font-bold text-slate-200 leading-none group-hover:text-teal-600 transition-colors">02</span>
                                 <div>
-                                    <a href="#" class="text-sm font-bold text-slate-800 group-hover:text-teal-700 transition-colors line-clamp-2">Chitwan National Park: Safari Guide</a>
-                                    <span class="text-xs text-slate-500 mt-1 block">Wildlife</span>
+                                    <a href="#latest" class="text-sm font-bold text-slate-800 group-hover:text-teal-700 transition-colors line-clamp-2">Native content fit</a>
+                                    <span class="text-xs text-slate-500 mt-1 block">In-feed · Sponsored</span>
                                 </div>
                             </li>
                             <li class="flex gap-4 items-start group cursor-pointer">
                                 <span class="text-3xl font-bold text-slate-200 leading-none group-hover:text-teal-600 transition-colors">03</span>
                                 <div>
-                                    <a href="#" class="text-sm font-bold text-slate-800 group-hover:text-teal-700 transition-colors line-clamp-2">Lumbini: Birthplace of Buddha</a>
-                                    <span class="text-xs text-slate-500 mt-1 block">Heritage</span>
+                                    <a href="#latest" class="text-sm font-bold text-slate-800 group-hover:text-teal-700 transition-colors line-clamp-2">Video playback and layout</a>
+                                    <span class="text-xs text-slate-500 mt-1 block">Video · Responsive</span>
                                 </div>
                             </li>
                         </ul>
                     </div>
 
-                    <!-- Newsletter Widget -->
-                    <div class="bg-slate-900 rounded-3xl shadow-xl p-8 text-white text-center relative overflow-hidden">
+                    <!-- QA Workflow -->
+                    <div id="newsletter" class="bg-slate-900 rounded-3xl shadow-xl p-8 text-white relative overflow-hidden">
                         <div class="absolute top-0 right-0 w-32 h-32 bg-teal-500 rounded-full blur-3xl opacity-20 -mr-10 -mt-10"></div>
-                        <i class="fas fa-envelope-open-text text-4xl mb-4 text-teal-400"></i>
-                        <h3 class="text-xl font-bold mb-2">Get Nepal Travel Tips</h3>
-                        <p class="text-sm text-slate-400 mb-6">Join our community and get the best Himalayan stories weekly.</p>
-                        <input type="email" placeholder="Your email address" class="w-full px-4 py-3 rounded-xl text-slate-900 text-sm mb-3 focus:outline-none focus:ring-2 focus:ring-teal-500 bg-white/10 border border-white/10 text-white placeholder-slate-400">
-                        <button class="w-full bg-teal-600 hover:bg-teal-500 text-white font-bold py-3 rounded-xl transition-colors text-sm shadow-lg shadow-teal-600/30">
-                            Subscribe
-                        </button>
+                        <i class="fas fa-shield-halved text-3xl mb-4 text-teal-400"></i>
+                        <h3 class="text-xl font-bold mb-2">A simple QA workflow</h3>
+                        <p class="text-sm text-slate-400 mb-6">Validate the creative, check the page fit, then confirm the experience across screens.</p>
+                        <div class="space-y-3 text-left text-sm">
+                            <p><i class="fas fa-circle-check mr-2 text-teal-400"></i> Inspect live ad slots</p>
+                            <p><i class="fas fa-circle-check mr-2 text-teal-400"></i> Simulate engagement formats</p>
+                            <p><i class="fas fa-circle-check mr-2 text-teal-400"></i> Verify responsive layouts</p>
+                        </div>
                     </div>
 
                 </div>
@@ -427,7 +1022,7 @@
     </main>
 
     <!-- ================= AD SLOT 6: BOTTOM BILLBOARD (970x250) ================= -->
-    <div class="w-full bg-white border-t border-b border-slate-200 py-8 flex justify-center">
+    <div class="ad-billboard-strip w-full bg-white border-t border-b border-slate-200 py-8 flex justify-center">
         <div class="ad-container w-full max-w-[970px] h-[250px] mx-4 hidden md:flex">
             <span class="ad-label">Advertisement</span>
             <!-- PASTE YOUR 970x250 AD CODE HERE -->
@@ -445,12 +1040,12 @@
             <div class="col-span-1 md:col-span-2">
                 <a href="#" class="flex items-center gap-3 text-2xl font-bold text-white mb-6">
                     <div class="w-10 h-10 bg-teal-700 rounded-xl flex items-center justify-center text-white">
-                        <i class="fas fa-mountain-sun"></i>
+                        <i class="fas fa-layer-group"></i>
                     </div>
-                    <span class="font-serif tracking-tight">Himalayan Wanderer</span>
+                    <span class="font-serif tracking-tight">Ad Preview Studio</span>
                 </a>
                 <p class="text-sm text-slate-400 max-w-sm mb-8 leading-relaxed">
-                    Inspiring you to explore the breathtaking landscapes, rich culture, and warm hospitality of Nepal. Namaste!
+                    A focused workspace for previewing ad placements and validating the experience before launch.
                 </p>
                 <div class="flex gap-4">
                     <a href="#" class="w-10 h-10 rounded-full bg-slate-900 flex items-center justify-center hover:bg-teal-600 hover:text-white transition-all"><i class="fab fa-instagram"></i></a>
@@ -461,32 +1056,32 @@
             </div>
             
             <div>
-                <h4 class="text-white font-bold mb-6 text-lg">Explore Nepal</h4>
+                <h4 class="text-white font-bold mb-6 text-lg">Workspace</h4>
                 <ul class="space-y-3 text-sm">
-                    <li><a href="#" class="hover:text-teal-400 transition-colors">Everest Region</a></li>
-                    <li><a href="#" class="hover:text-teal-400 transition-colors">Annapurna Region</a></li>
-                    <li><a href="#" class="hover:text-teal-400 transition-colors">Kathmandu Valley</a></li>
-                    <li><a href="#" class="hover:text-teal-400 transition-colors">Chitwan & Terai</a></li>
+                    <li><a href="#latest" class="hover:text-teal-400 transition-colors">Live placements</a></li>
+                    <li><a href="#trending" class="hover:text-teal-400 transition-colors">Test scenarios</a></li>
+                    <li><a href="#newsletter" class="hover:text-teal-400 transition-colors">QA workflow</a></li>
+                    <li><a href="#home" class="hover:text-teal-400 transition-colors">Overview</a></li>
                 </ul>
             </div>
             
             <div>
-                <h4 class="text-white font-bold mb-6 text-lg">Company</h4>
+                <h4 class="text-white font-bold mb-6 text-lg">Ad formats</h4>
                 <ul class="space-y-3 text-sm">
-                    <li><a href="#" class="hover:text-teal-400 transition-colors">About Us</a></li>
-                    <li><a href="#" class="hover:text-teal-400 transition-colors">Contact</a></li>
-                    <li><a href="#" class="hover:text-teal-400 transition-colors">Privacy Policy</a></li>
-                    <li><a href="#" class="hover:text-teal-400 transition-colors">Advertise</a></li>
+                    <li><a href="#latest" class="hover:text-teal-400 transition-colors">Display ads</a></li>
+                    <li><a href="#latest" class="hover:text-teal-400 transition-colors">Native ads</a></li>
+                    <li><a href="#latest" class="hover:text-teal-400 transition-colors">Video ads</a></li>
+                    <li><a href="#toggle-tester" onclick="document.getElementById('toggle-tester').click(); return false;" class="hover:text-teal-400 transition-colors">Open test controls</a></li>
                 </ul>
             </div>
         </div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
-            &copy; 2026 Himalayan Wanderer. All rights reserved. Designed for premium travel experiences.
+            &copy; 2026 Ad Preview Studio. Built for confident ad launches.
         </div>
     </footer>
 
     <!-- ================= STICKY MOBILE AD (320x50) ================= -->
-    <div class="fixed bottom-0 left-0 w-full bg-white border-t border-slate-200 p-2 flex justify-center z-40 md:hidden shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)]">
+    <div class="ad-mobile-strip fixed bottom-0 left-0 w-full bg-white border-t border-slate-200 p-2 flex justify-center z-40 md:hidden shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)]">
         <div class="ad-container w-full max-w-[320px] h-[50px]">
             <span class="ad-label" style="top: 2px; left: 4px; font-size: 0.45rem;">Ad</span>
             <!-- PASTE YOUR 320x50 AD CODE HERE -->
@@ -532,11 +1127,11 @@
     <div id="push-prompt">
         <div class="flex items-start gap-4">
             <div class="w-12 h-12 rounded-2xl bg-teal-50 flex items-center justify-center flex-shrink-0 border border-teal-100">
-                <i class="fas fa-mountain-sun text-teal-700 text-xl"></i>
+                <i class="fas fa-layer-group text-teal-700 text-xl"></i>
             </div>
             <div>
-                <h4 class="text-sm font-bold text-slate-800">Himalayan Wanderer</h4>
-                <p class="text-xs text-slate-500 mt-1 mb-4 leading-relaxed">Want to receive notifications about new trekking guides and exclusive travel deals?</p>
+                <h4 class="text-sm font-bold text-slate-800">Ad Preview Studio</h4>
+                <p class="text-xs text-slate-500 mt-1 mb-4 leading-relaxed">Preview engagement formats and confirm the page experience before launch.</p>
                 <div class="flex gap-3">
                     <button onclick="closePush()" class="bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold px-4 py-2 rounded-lg transition-colors shadow-sm">Allow</button>
                     <button onclick="closePush()" class="bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold px-4 py-2 rounded-lg transition-colors">Block</button>
@@ -553,6 +1148,25 @@
             const toggleBtn = document.getElementById('toggle-tester');
             const closeBtn = document.getElementById('close-tester');
             const panel = document.getElementById('ad-tester-panel');
+            const menuToggle = document.getElementById('mobile-menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (menuToggle && mobileMenu) {
+                menuToggle.addEventListener('click', () => {
+                    const isOpen = mobileMenu.classList.toggle('is-open');
+                    menuToggle.setAttribute('aria-expanded', String(isOpen));
+                    menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+                    menuToggle.innerHTML = `<i class="fas fa-${isOpen ? 'times' : 'bars'}"></i>`;
+                });
+                mobileMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.remove('is-open');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        menuToggle.setAttribute('aria-label', 'Open navigation menu');
+                        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                    });
+                });
+            }
 
             if (toggleBtn && panel) {
                 toggleBtn.addEventListener('click', (e) => {
