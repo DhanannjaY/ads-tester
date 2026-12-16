@@ -105,8 +105,8 @@
             height: 100%;
             border: none;
         }
-        #instream-ad-container { position: absolute; inset: 0; z-index: 2; }
-        #instream-play-button {
+        #outstream-ad-container { position: absolute; inset: 0; z-index: 2; }
+        #outstream-play-button {
             position: absolute;
             top: 50%;
             left: 50%;
@@ -120,7 +120,7 @@
             font-size: .8rem;
             font-weight: 700;
         }
-        #instream-status {
+        #outstream-status {
             position: absolute;
             right: .5rem;
             bottom: .5rem;
@@ -1060,17 +1060,14 @@
                         <script async src="https://direct.us.adstork.com/v1/serve.js?fid=8d6cff51-9fc0-431a-bcf7-0a4ac62d3cdd"></script>
                     </div>
 
-                    <!-- ================= AD SLOT 5: SIDEBAR IN-STREAM VAST VIDEO (300x250) ========== -->
+                    <!-- ================= AD SLOT 5: SIDEBAR OUTSTREAM VAST VIDEO (300x250) ========= -->
                     <div class="ad-container w-full h-[250px]">
                         <span class="ad-label">Video Advertisement</span>
-                        <div class="video-ad-container h-full" id="instream-video-player">
-                            <video id="instream-content-video" playsinline poster="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80">
-                                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div id="instream-ad-container"></div>
-                            <button id="instream-play-button" type="button">Play video</button>
-                            <p id="instream-status" role="status" aria-live="polite" hidden></p>
+                        <div class="video-ad-container h-full" id="outstream-video-player">
+                            <video id="outstream-video" playsinline poster="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" aria-label="Outstream video ad"></video>
+                            <div id="outstream-ad-container"></div>
+                            <button id="outstream-play-button" type="button">Play video ad</button>
+                            <p id="outstream-status" role="status" aria-live="polite" hidden></p>
                         </div>
                     </div>
 
@@ -1287,10 +1284,10 @@
             const interstitial = document.getElementById('interstitial-preview');
             const openInterstitialBtn = document.getElementById('open-interstitial-preview');
             const closeInterstitialBtn = document.getElementById('close-interstitial-preview');
-            const video = document.getElementById('instream-content-video');
-            const adContainer = document.getElementById('instream-ad-container');
-            const videoPlayButton = document.getElementById('instream-play-button');
-            const videoStatus = document.getElementById('instream-status');
+            const video = document.getElementById('outstream-video');
+            const adContainer = document.getElementById('outstream-ad-container');
+            const videoPlayButton = document.getElementById('outstream-play-button');
+            const videoStatus = document.getElementById('outstream-status');
 
             if (menuToggle && mobileMenu) {
                 menuToggle.addEventListener('click', () => {
@@ -1342,70 +1339,77 @@
             if (video && adContainer && videoPlayButton && videoStatus) {
                 const adTagUrl = 'https://direct.us.adstork.com/v1/vast?fid=bf7f474a-e747-4067-b293-e2cfc48cfe63';
                 let adsRequested = false;
-                let contentReady = false;
+                let displayInitialized = false;
+                let adsLoader;
+                let displayContainer;
                 let adsManager;
 
-                const playContent = (statusMessage) => {
-                    contentReady = true;
-                    video.controls = true;
-                    adContainer.style.display = 'none';
-                    videoPlayButton.hidden = true;
-                    if (statusMessage) {
-                        videoStatus.textContent = statusMessage;
-                        videoStatus.hidden = false;
-                    } else {
-                        videoStatus.hidden = true;
+                const finishOutstream = () => {
+                    if (!adsManager) {
+                        return;
                     }
-                    video.play().then(() => {
-                        videoPlayButton.hidden = true;
-                    }).catch((error) => {
-                        console.warn('Content video playback did not start.', error);
-                        videoStatus.textContent = 'Playback was blocked. Select Continue video to try again.';
-                        videoStatus.hidden = false;
-                        videoPlayButton.hidden = false;
-                        videoPlayButton.disabled = false;
-                        videoPlayButton.textContent = 'Continue video';
-                    });
+                    adsManager.destroy();
+                    adsManager = null;
+                    adContainer.style.display = 'none';
+                    videoPlayButton.hidden = false;
+                    videoPlayButton.disabled = false;
+                    videoPlayButton.textContent = 'Replay video ad';
+                    videoStatus.textContent = 'Video ad finished.';
+                    videoStatus.hidden = false;
+                    adsRequested = false;
                 };
 
-                const continueWithoutAd = (error) => {
-                    console.warn('In-stream VAST ad could not be played; continuing with the content video.', error);
+                const handleOutstreamError = (error) => {
+                    console.warn('Outstream VAST ad could not be played.', error);
                     if (adsManager) {
                         adsManager.destroy();
                         adsManager = null;
                     }
-                    playContent('Ad unavailable; continuing with the video.');
+                    adContainer.style.display = 'none';
+                    videoPlayButton.hidden = false;
+                    videoPlayButton.disabled = false;
+                    videoPlayButton.textContent = 'Retry video ad';
+                    videoStatus.textContent = 'The video ad is unavailable. You can try again.';
+                    videoStatus.hidden = false;
+                    adsRequested = false;
                 };
 
-                const startInstreamAd = () => {
+                const startOutstreamAd = () => {
                     if (!window.google || !window.google.ima) {
-                        continueWithoutAd(new Error('Google IMA SDK did not load.'));
+                        handleOutstreamError(new Error('Google IMA SDK did not load.'));
                         return;
                     }
 
                     try {
-                        const displayContainer = new google.ima.AdDisplayContainer(adContainer, video);
-                        const adsLoader = new google.ima.AdsLoader(displayContainer);
-
-                        adsLoader.addEventListener(google.ima.AdsManagerLoadedEvent.Type.ADS_MANAGER_LOADED, (event) => {
-                            try {
-                                adsManager = event.getAdsManager(video);
-                                adsManager.addEventListener(google.ima.AdErrorEvent.Type.AD_ERROR, (adError) => {
-                                    continueWithoutAd(adError.getError());
-                                });
-                                adsManager.addEventListener(google.ima.AdEvent.Type.CONTENT_PAUSE_REQUESTED, () => video.pause());
-                                adsManager.addEventListener(google.ima.AdEvent.Type.CONTENT_RESUME_REQUESTED, () => playContent());
-                                adsManager.init(video.clientWidth, video.clientHeight, google.ima.ViewMode.NORMAL);
-                                adsManager.start();
-                            } catch (error) {
-                                continueWithoutAd(error);
-                            }
-                        });
-                        adsLoader.addEventListener(google.ima.AdErrorEvent.Type.AD_ERROR, (adError) => {
-                            continueWithoutAd(adError.getError());
-                        });
-
-                        displayContainer.initialize();
+                        if (!adsLoader) {
+                            displayContainer = new google.ima.AdDisplayContainer(adContainer, video);
+                            adsLoader = new google.ima.AdsLoader(displayContainer);
+                            adsLoader.addEventListener(google.ima.AdsManagerLoadedEvent.Type.ADS_MANAGER_LOADED, (event) => {
+                                try {
+                                    adsManager = event.getAdsManager(video);
+                                    adsManager.addEventListener(google.ima.AdErrorEvent.Type.AD_ERROR, (adError) => {
+                                        handleOutstreamError(adError.getError());
+                                    });
+                                    adsManager.addEventListener(google.ima.AdEvent.Type.STARTED, () => {
+                                        videoPlayButton.hidden = true;
+                                        videoStatus.hidden = true;
+                                    });
+                                    adsManager.addEventListener(google.ima.AdEvent.Type.CONTENT_RESUME_REQUESTED, finishOutstream);
+                                    adsManager.addEventListener(google.ima.AdEvent.Type.ALL_ADS_COMPLETED, finishOutstream);
+                                    adsManager.init(video.clientWidth, video.clientHeight, google.ima.ViewMode.NORMAL);
+                                    adsManager.start();
+                                } catch (error) {
+                                    handleOutstreamError(error);
+                                }
+                            });
+                            adsLoader.addEventListener(google.ima.AdErrorEvent.Type.AD_ERROR, (adError) => {
+                                handleOutstreamError(adError.getError());
+                            });
+                        }
+                        if (!displayInitialized) {
+                            displayContainer.initialize();
+                            displayInitialized = true;
+                        }
                         const request = new google.ima.AdsRequest();
                         request.adTagUrl = adTagUrl;
                         request.linearAdSlotWidth = video.clientWidth;
@@ -1414,24 +1418,25 @@
                         request.nonLinearAdSlotHeight = Math.round(video.clientHeight / 3);
                         adsLoader.requestAds(request);
                     } catch (error) {
-                        continueWithoutAd(error);
+                        handleOutstreamError(error);
                     }
                 };
 
                 videoPlayButton.addEventListener('click', () => {
-                    if (contentReady) {
-                        video.play().catch((error) => {
-                            console.warn('Content video playback did not start.', error);
-                            videoStatus.textContent = 'Playback was blocked. Select Continue video to try again.';
-                            videoStatus.hidden = false;
-                            videoPlayButton.disabled = false;
-                            videoPlayButton.textContent = 'Continue video';
-                        });
-                    } else if (!adsRequested) {
+                    if (!adsRequested) {
                         adsRequested = true;
                         videoPlayButton.disabled = true;
-                        videoPlayButton.textContent = 'Loading video…';
-                        startInstreamAd();
+                        videoPlayButton.textContent = 'Loading video ad…';
+                        videoStatus.textContent = 'Requesting video ad…';
+                        videoStatus.hidden = false;
+                        adContainer.style.display = 'block';
+                        startOutstreamAd();
+                    }
+                });
+
+                window.addEventListener('resize', () => {
+                    if (adsManager) {
+                        adsManager.resize(video.clientWidth, video.clientHeight, google.ima.ViewMode.NORMAL);
                     }
                 });
             }
